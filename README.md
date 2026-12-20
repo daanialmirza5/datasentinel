@@ -1,5 +1,7 @@
 # DataSentinel
 
+[![CI](https://github.com/daanialmirza5/datasentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/daanialmirza5/datasentinel/actions/workflows/ci.yml)
+
 **Catch silent data failures before they corrupt your decisions.**
 
 **[Live demo](https://datasentinel-demo.onrender.com)**: a read-only demo workspace with sample datasets, drift, lineage and the fault lab. It runs on Render's free tier, so the first request can take about a minute while the server wakes.
